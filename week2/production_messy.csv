@@ -1,0 +1,311 @@
+date,shift,operator,product,planned,actual,rejected,rate
+2026-08-01,A,Ramesh,Bracket,1100,978.0,22.0,4.5
+2026-08-01,B,Ramesh,Bracket,900,785.0,52.0,4.5
+2026-08-01,C,Ramesh,Gear Housing,1100,1058.0,10.0,4.5
+2026-08-02,A,Rakesh,Gear Housing,900,879.0,40.0,4.5
+2026-08-02,B,Rakesh,Shaft,1100,1116.0,19.0,5.0
+2026-08-02,C,Ramesh,Gear Housing,1100,1021.0,49.0,5.0
+2026-08-03,A,Suresh,Gear Housing,1000,921.0,53.0,5.0
+2026-08-03,B,Dinesh,Gear Housing,900,773.0,27.0,5.0
+2026-08-03,C,Ramesh,Bracket,1100,1017.0,34.0,4.5
+2026-08-04,A,Rakesh,Shaft,1000,870.0,58.0,5.0
+2026-08-04,B,Ramesh,Gear Housing,1100,999.0,47.0,4.5
+2026-08-04,C,Suresh,Gear Housing,1000,870.0,29.0,5.0
+2026-08-05,A,Mahesh,Gear Housing,1000,1012.0,28.0,5.0
+2026-08-05,B,Mahesh,Bracket,900,921.0,48.0,4.5
+2026-08-05,C,Suresh,Bracket,1100,1112.0,51.0,4.5
+2026-08-06,A,Dinesh,Shaft,900,868.0,45.0,4.5
+2026-08-06,B,Ramesh,Gear Housing,1100,1033.0,57.0,4.5
+2026-08-06,C,Mahesh,Gear Housing,1000,952.0,18.0,5.0
+2026-08-07,A,Dinesh,Shaft,900,917.0,46.0,5.0
+2026-08-07,B,Suresh,Gear Housing,900,817.0,,5.0
+2026-08-07,C,Dinesh,Bracket,1100,1099.0,30.0,5.0
+2026-08-08,A,Rakesh,Shaft,900,785.0,10.0,4.5
+2026-08-08,B,Suresh,Bracket,900,789.0,32.0,4.5
+2026-08-08,C,  Rakesh ,Shaft,1000,947.0,38.0,5.0
+2026-08-09,A,Ramesh,Bracket,1100,,51.0,4.5
+2026-08-09,B,  Rakesh ,Shaft,1100,1176.0,54.0,5.0
+2026-08-09,C,Dinesh,Gear Housing,900,825.0,34.0,4.5
+2026-08-10,A,Mahesh,Bracket,1100,1174.0,53.0,4.5
+2026-08-10,B,Mahesh,Bracket,1100,977.0,37.0,4.5
+2026-08-10,C,Suresh,Bracket,900,845.0,,4.5
+2026-08-11,A,,gear housing,1100,1032.0,12.0,5.0
+2026-08-11,B,  Ramesh ,Gear Housing,1000,911.0,41.0,4.5
+2026-08-11,C,Dinesh,gear housing,900,937.0,53.0,4.5
+2026-08-12,A,Dinesh,Bracket,900,918.0,15.0,5.0
+2026-08-12,B,Rakesh,Shaft,1100,1173.0,18.0,4.5
+2026-08-12,C,,Bracket,1100,1029.0,46.0,5.0
+2026-08-13,A,Rakesh,Shaft,1000,1080.0,12.0,4.5
+2026-08-13,B,Mahesh,Gear Housing,900,,42.0,4.5
+2026-08-13,C,Ramesh,Gear Housing,1100,1006.0,50.0,4.5
+2026-08-14,A,Ramesh,Shaft,900,767.0,9.0,4.5
+2026-08-14,B,Dinesh,Gear Housing,1000,1021.0,39.0,4.5
+2026-08-14,C,Rakesh,Bracket,1100,1175.0,35.0,4.5
+2026-08-15,A,Dinesh,Gear Housing,1000,1056.0,11.0,4.5
+2026-08-15,B,Mahesh,Shaft,1100,1060.0,31.0,5.0
+2026-08-15,C,Ramesh,Gear Housing,1100,963.0,,5.0
+2026-08-16,A,Suresh,Gear Housing,900,813.0,39.0,5.0
+2026-08-16,B,,Shaft,900,858.0,34.0,4.5
+2026-08-16,C,Rakesh,Gear Housing,900,863.0,8.0,4.5
+2026-08-17,A,Suresh,Gear Housing,900,,31.0,5.0
+2026-08-17,B,Dinesh,gear housing,1000,904.0,15.0,5.0
+2026-08-17,C,Mahesh,Shaft,900,849.0,23.0,5.0
+2026-08-18,A,Rakesh,Bracket,1100,1137.0,50.0,5.0
+2026-08-18,B,Mahesh,gear housing,900,798.0,8.0,4.5
+2026-08-18,C,Ramesh,Gear Housing,1100,1030.0,42.0,5.0
+2026-08-19,A,Rakesh,Gear Housing,1100,1168.0,8.0,4.5
+2026-08-19,B,Rakesh,Gear Housing,900,767.0,48.0,4.5
+2026-08-19,C,Rakesh,Gear Housing,1000,880.0,42.0,4.5
+2026-08-20,A,Dinesh,Bracket,1100,970.0,42.0,5.0
+2026-08-20,B,Mahesh,Gear Housing,1000,902.0,21.0,5.0
+2026-08-20,C,Mahesh,Shaft,900,921.0,25.0,4.5
+2026-08-21,A,Rakesh,BRACKET,900,867.0,11.0,4.5
+2026-08-21,B,Rakesh,Shaft,1100,1004.0,13.0,5.0
+2026-08-21,C,Suresh,Shaft,900,975.0,23.0,4.5
+2026-08-22,A,  Rakesh ,Bracket,1000,1063.0,24.0,4.5
+2026-08-22,B,Rakesh,Shaft,1100,1159.0,47.0,4.5
+2026-08-22,C,Ramesh,Gear Housing,900,817.0,52.0,4.5
+2026-08-23,A,Rakesh,Gear Housing,1000,922.0,50.0,5.0
+2026-08-23,B,Mahesh,Bracket,900,925.0,36.0,5.0
+2026-08-23,C,  Dinesh ,Shaft,900,773.0,7.0,4.5
+2026-08-24,A,Suresh,Bracket,1000,1047.0,21.0,4.5
+2026-08-24,B,Rakesh,Bracket,1100,1063.0,32.0,4.5
+2026-08-24,C,Suresh,Bracket,900,769.0,7.0,5.0
+2026-08-25,A,Suresh,Shaft,1100,1091.0,13.0,4.5
+2026-08-25,B,Ramesh,SHAFT,1000,943.0,18.0,4.5
+2026-08-25,C,Mahesh,Bracket,1100,976.0,60.0,5.0
+2026-08-26,A,Suresh,Gear Housing,1100,1141.0,60.0,4.5
+2026-08-26,B,Dinesh,Gear Housing,900,975.0,16.0,5.0
+2026-08-26,C,Suresh,Shaft,1000,,15.0,4.5
+2026-08-27,A,Ramesh,Shaft,1000,1073.0,19.0,4.5
+2026-08-27,B,Mahesh,Gear Housing,1000,939.0,19.0,4.5
+2026-08-27,C,Dinesh,Shaft,1100,999.0,22.0,4.5
+2026-08-28,A,Rakesh,Shaft,1000,939.0,48.0,5.0
+2026-08-28,B,Mahesh,Gear Housing,900,779.0,42.0,5.0
+2026-08-28,C,Rakesh,Shaft,900,777.0,27.0,5.0
+2026-08-29,A,Rakesh,Gear Housing,1000,1005.0,29.0,4.5
+2026-08-29,B,Dinesh,Gear Housing,1000,861.0,38.0,4.5
+2026-08-29,C,Ramesh,Bracket,1000,960.0,26.0,5.0
+2026-08-30,A,Ramesh,Bracket,1100,1167.0,24.0,5.0
+2026-08-30,B,Mahesh,Shaft,1100,1054.0,49.0,5.0
+2026-08-30,C,Suresh,Shaft,1100,982.0,47.0,5.0
+2026-08-31,A,Suresh,Bracket,1100,1141.0,41.0,5.0
+2026-08-31,B,Ramesh,Shaft,1000,990.0,23.0,4.5
+2026-08-31,C,Rakesh,BRACKET,1000,1051.0,46.0,5.0
+2026-09-01,A,Dinesh,Bracket,1000,963.0,18.0,5.0
+2026-09-01,B,Ramesh,Shaft,1100,993.0,37.0,5.0
+2026-09-01,C,Suresh,Bracket,900,959.0,24.0,4.5
+2026-09-02,A,Ramesh,gear housing,900,787.0,20.0,5.0
+2026-09-02,B,Ramesh,Shaft,1100,1167.0,31.0,4.5
+2026-09-02,C,Dinesh,Shaft,1100,1128.0,30.0,4.5
+2026-09-03,A,Ramesh,Gear Housing,900,917.0,54.0,5.0
+2026-09-03,B,Rakesh,Shaft,900,795.0,8.0,4.5
+2026-09-03,C,Suresh,Shaft,900,866.0,47.0,5.0
+2026-09-04,A,Rakesh,Shaft,1000,1006.0,58.0,5.0
+2026-09-04,B,Dinesh,Shaft,900,940.0,21.0,4.5
+2026-09-04,C,Rakesh,Shaft,1100,1020.0,45.0,4.5
+2026-09-05,A,Ramesh,BRACKET,1000,962.0,23.0,4.5
+2026-09-05,B,Mahesh,Bracket,1000,935.0,10.0,4.5
+2026-09-05,C,Dinesh,Bracket,900,809.0,14.0,4.5
+2026-09-06,A,Dinesh,Shaft,900,856.0,39.0,5.0
+2026-09-06,B,Suresh,Shaft,1000,865.0,,4.5
+2026-09-06,C,Dinesh,Gear Housing,1100,1047.0,27.0,5.0
+2026-09-07,A,Dinesh,Bracket,1000,1068.0,52.0,4.5
+2026-09-07,B,Mahesh,Shaft,1000,906.0,36.0,4.5
+2026-09-07,C,  Dinesh ,Bracket,1000,936.0,15.0,5.0
+2026-09-08,A,  Rakesh ,Gear Housing,900,909.0,30.0,4.5
+2026-09-08,B,Dinesh,Gear Housing,900,914.0,60.0,5.0
+2026-09-08,C,Mahesh,Shaft,900,762.0,25.0,4.5
+2026-09-09,A,Mahesh,Shaft,1000,933.0,22.0,5.0
+2026-09-09,B,Ramesh,Shaft,1000,1063.0,6.0,4.5
+2026-09-09,C,Ramesh,Bracket,1000,907.0,7.0,4.5
+2026-09-10,A,Ramesh,Bracket,900,801.0,14.0,4.5
+2026-09-10,B,Ramesh,Bracket,900,871.0,18.0,5.0
+2026-09-10,C,Mahesh,Gear Housing,1100,1015.0,43.0,4.5
+2026-09-11,A,,Bracket,900,829.0,6.0,5.0
+2026-09-11,B,Dinesh,Shaft,1100,1123.0,50.0,4.5
+2026-09-11,C,Suresh,Gear Housing,900,901.0,49.0,5.0
+2026-09-12,A,Ramesh,Bracket,1100,1103.0,55.0,4.5
+2026-09-12,B,Dinesh,Bracket,1000,986.0,28.0,4.5
+2026-09-12,C,Mahesh,Gear Housing,1100,1115.0,59.0,5.0
+2026-09-13,A,Dinesh,Shaft,1000,877.0,45.0,5.0
+2026-09-13,B,Dinesh,Gear Housing,1100,989.0,51.0,5.0
+2026-09-13,C,Rakesh,Shaft,1100,1156.0,34.0,5.0
+2026-09-14,A,Mahesh,Shaft,1100,1101.0,59.0,4.5
+2026-09-14,B,Dinesh,Gear Housing,900,821.0,53.0,5.0
+2026-09-14,C,Dinesh,Shaft,1100,1106.0,6.0,5.0
+2026-09-15,A,Dinesh,Gear Housing,1000,896.0,27.0,5.0
+2026-09-15,B,Rakesh,Bracket,1000,921.0,22.0,4.5
+2026-09-15,C,Ramesh,Gear Housing,1100,998.0,51.0,5.0
+2026-09-16,A,Suresh,Bracket,1000,992.0,35.0,5.0
+2026-09-16,B,Ramesh,Gear Housing,1000,1052.0,23.0,4.5
+2026-09-16,C,Suresh,Shaft,1000,1027.0,47.0,5.0
+2026-09-17,A,Rakesh,Shaft,1000,991.0,32.0,5.0
+2026-09-17,B,Dinesh,Shaft,1000,1029.0,24.0,5.0
+2026-09-17,C,Suresh,Shaft,900,780.0,12.0,4.5
+2026-09-18,A,Dinesh,Shaft,900,805.0,51.0,5.0
+2026-09-18,B,Suresh,Shaft,900,963.0,19.0,5.0
+2026-09-18,C,Ramesh,Bracket,900,827.0,39.0,4.5
+2026-09-19,A,Ramesh,Bracket,1000,861.0,23.0,4.5
+2026-09-19,B,  Dinesh ,Gear Housing,1100,1172.0,60.0,4.5
+2026-09-19,C,Dinesh,Shaft,1100,1022.0,33.0,5.0
+2026-09-20,A,Mahesh,Shaft,900,763.0,12.0,4.5
+2026-09-20,B,Ramesh,Bracket,1000,975.0,45.0,4.5
+2026-09-20,C,Rakesh,Shaft,900,788.0,10.0,4.5
+2026-09-21,A,Dinesh,Bracket,900,892.0,43.0,4.5
+2026-09-21,B,Dinesh,Shaft,1100,1047.0,24.0,5.0
+2026-09-21,C,Rakesh,Gear Housing,1000,995.0,44.0,4.5
+2026-09-22,A,Suresh,Shaft,900,910.0,47.0,4.5
+2026-09-22,B,Suresh,BRACKET,900,811.0,9.0,4.5
+2026-09-22,C,Dinesh,Bracket,900,854.0,43.0,5.0
+2026-09-23,A,Suresh,Shaft,1000,858.0,50.0,5.0
+2026-09-23,B,Dinesh,Gear Housing,1100,1170.0,48.0,4.5
+2026-09-23,C,Rakesh,Bracket,1000,1051.0,56.0,4.5
+2026-09-24,A,Rakesh,Gear Housing,1000,879.0,46.0,4.5
+2026-09-24,B,Suresh,Gear Housing,1000,1061.0,8.0,4.5
+2026-09-24,C,Rakesh,Shaft,1000,1002.0,33.0,4.5
+2026-09-25,A,Mahesh,Bracket,1000,,30.0,5.0
+2026-09-25,B,Dinesh,Shaft,1100,1088.0,10.0,4.5
+2026-09-25,C,Mahesh,Bracket,1000,1038.0,21.0,4.5
+2026-09-26,A,Rakesh,Bracket,900,808.0,6.0,5.0
+2026-09-26,B,Suresh,Shaft,1100,960.0,38.0,5.0
+2026-09-26,C,Rakesh,Shaft,1000,896.0,45.0,5.0
+2026-09-27,A,Mahesh,Shaft,900,870.0,26.0,5.0
+2026-09-27,B,Suresh,Shaft,1100,976.0,31.0,5.0
+2026-09-27,C,Dinesh,Bracket,1000,1019.0,7.0,5.0
+2026-09-28,A,Mahesh,Shaft,900,830.0,12.0,5.0
+2026-09-28,B,Ramesh,Bracket,1100,1161.0,60.0,5.0
+2026-09-28,C,Suresh,Bracket,1000,863.0,28.0,5.0
+2026-09-29,A,Ramesh,Gear Housing,1100,1063.0,22.0,4.5
+2026-09-29,B,Dinesh,Gear Housing,1000,962.0,6.0,4.5
+2026-09-29,C,Mahesh,Bracket,1100,990.0,5.0,5.0
+2026-09-30,A,Ramesh,Shaft,900,807.0,12.0,4.5
+2026-09-30,B,Mahesh,Bracket,1000,1033.0,50.0,5.0
+2026-09-30,C,Dinesh,Shaft,1000,1063.0,20.0,5.0
+2026-10-01,A,Dinesh,Gear Housing,1100,987.0,43.0,4.5
+2026-10-01,B,Dinesh,Shaft,900,820.0,55.0,5.0
+2026-10-01,C,Mahesh,Bracket,900,822.0,42.0,5.0
+2026-10-02,A,Rakesh,Shaft,900,864.0,27.0,5.0
+2026-10-02,B,Rakesh,Shaft,1100,,34.0,5.0
+2026-10-02,C,Suresh,Bracket,900,928.0,29.0,4.5
+2026-10-03,A,Mahesh,Bracket,1000,861.0,35.0,5.0
+2026-10-03,B,Suresh,SHAFT,1000,1019.0,7.0,4.5
+2026-10-03,C,Mahesh,Gear Housing,1100,1101.0,60.0,5.0
+2026-10-04,A,Dinesh,Gear Housing,900,884.0,51.0,4.5
+2026-10-04,B,Suresh,Gear Housing,1000,1072.0,35.0,5.0
+2026-10-04,C,Dinesh,Bracket,1000,1009.0,10.0,5.0
+2026-10-05,A,Rakesh,Shaft,1100,1169.0,25.0,5.0
+2026-10-05,B,Rakesh,Gear Housing,1100,959.0,20.0,5.0
+2026-10-05,C,Ramesh,Shaft,900,941.0,11.0,4.5
+2026-10-06,A,Mahesh,Gear Housing,1000,892.0,7.0,5.0
+2026-10-06,B,Mahesh,Shaft,900,825.0,32.0,4.5
+2026-10-06,C,Dinesh,Bracket,900,885.0,48.0,4.5
+2026-10-07,A,Ramesh,Bracket,900,794.0,60.0,5.0
+2026-10-07,B,Suresh,Shaft,1100,,42.0,4.5
+2026-10-07,C,  Mahesh ,Shaft,900,868.0,21.0,4.5
+2026-10-08,A,Mahesh,Bracket,1000,1080.0,39.0,4.5
+2026-10-08,B,Mahesh,Bracket,900,863.0,24.0,5.0
+2026-10-08,C,Dinesh,Shaft,1100,1014.0,17.0,5.0
+2026-10-09,A,Suresh,Shaft,1000,877.0,41.0,5.0
+2026-10-09,B,Mahesh,Gear Housing,1100,1025.0,58.0,5.0
+2026-10-09,C,Rakesh,Bracket,1000,852.0,54.0,4.5
+2026-10-10,A,Dinesh,Shaft,1100,1140.0,54.0,4.5
+2026-10-10,B,Mahesh,Gear Housing,1100,1155.0,45.0,4.5
+2026-10-10,C,Suresh,Bracket,1100,1014.0,11.0,4.5
+2026-10-11,A,Dinesh,Gear Housing,1000,1051.0,42.0,5.0
+2026-10-11,B,  Ramesh ,Shaft,1100,983.0,,5.0
+2026-10-11,C,Suresh,Bracket,900,801.0,28.0,5.0
+2026-10-12,A,Dinesh,Shaft,900,815.0,52.0,5.0
+2026-10-12,B,,Gear Housing,900,869.0,53.0,4.5
+2026-10-12,C,Dinesh,bracket,1100,1135.0,28.0,4.5
+2026-10-13,A,Mahesh,Bracket,1000,853.0,12.0,5.0
+2026-10-13,B,Mahesh,Bracket,1000,1022.0,29.0,5.0
+2026-10-13,C,Suresh,Shaft,900,922.0,6.0,5.0
+2026-10-14,A,Ramesh,Bracket,1100,1006.0,,5.0
+2026-10-14,B,Dinesh,Gear Housing,1100,1027.0,13.0,4.5
+2026-10-14,C,Dinesh,Gear Housing,900,827.0,11.0,4.5
+2026-10-15,A,Dinesh,Shaft,1100,984.0,28.0,5.0
+2026-10-15,B,Suresh,Shaft,1100,1140.0,46.0,4.5
+2026-10-15,C,Dinesh,Shaft,1000,1007.0,7.0,5.0
+2026-10-16,A,Dinesh,Gear Housing,900,863.0,59.0,5.0
+2026-10-16,B,Mahesh,Bracket,900,925.0,46.0,5.0
+2026-10-16,C,Mahesh,Gear Housing,900,851.0,12.0,5.0
+2026-10-17,A,Suresh,Bracket,900,919.0,45.0,4.5
+2026-10-17,B,Mahesh,Gear Housing,900,951.0,13.0,4.5
+2026-10-17,C,Rakesh,Gear Housing,900,962.0,42.0,4.5
+2026-10-18,A,Suresh,Bracket,900,834.0,5.0,5.0
+2026-10-18,B,Rakesh,Shaft,900,783.0,56.0,4.5
+2026-10-18,C,Ramesh,Gear Housing,900,919.0,5.0,5.0
+2026-10-19,A,Mahesh,Gear Housing,900,900.0,16.0,5.0
+2026-10-19,B,Dinesh,Bracket,900,782.0,12.0,4.5
+2026-10-19,C,Mahesh,Bracket,1000,964.0,42.0,4.5
+2026-10-20,A,Suresh,Bracket,1000,978.0,7.0,5.0
+2026-10-20,B,Ramesh,Gear Housing,1000,1014.0,35.0,5.0
+2026-10-20,C,Ramesh,Shaft,1000,1025.0,50.0,5.0
+2026-10-21,A,Ramesh,Shaft,900,980.0,43.0,4.5
+2026-10-21,B,Mahesh,Bracket,900,782.0,45.0,5.0
+2026-10-21,C,Rakesh,Shaft,1000,1002.0,34.0,5.0
+2026-10-22,A,Ramesh,Bracket,900,953.0,46.0,4.5
+2026-10-22,B,Suresh,Shaft,1000,965.0,26.0,5.0
+2026-10-22,C,Ramesh,Shaft,1000,956.0,32.0,5.0
+2026-10-23,A,Mahesh,Gear Housing,1100,1015.0,48.0,5.0
+2026-10-23,B,Ramesh,Gear Housing,900,773.0,32.0,4.5
+2026-10-23,C,Mahesh,Gear Housing,1100,1139.0,40.0,4.5
+2026-10-24,A,Rakesh,Shaft,1100,1093.0,47.0,4.5
+2026-10-24,B,Dinesh,Bracket,1000,940.0,8.0,5.0
+2026-10-24,C,Mahesh,gear housing,1100,1029.0,41.0,4.5
+2026-10-25,A,Dinesh,Gear Housing,900,918.0,59.0,4.5
+2026-10-25,B,Rakesh,Shaft,1000,1066.0,12.0,5.0
+2026-10-25,C,Dinesh,Bracket,1100,1007.0,54.0,4.5
+2026-10-26,A,Mahesh,Gear Housing,1100,1118.0,16.0,5.0
+2026-10-26,B,Mahesh,Shaft,1100,1145.0,,4.5
+2026-10-26,C,Suresh,Bracket,900,972.0,47.0,5.0
+2026-10-27,A,Ramesh,Gear Housing,900,786.0,52.0,4.5
+2026-10-27,B,Dinesh,Shaft,1000,957.0,15.0,5.0
+2026-10-27,C,Mahesh,Bracket,1000,1034.0,43.0,4.5
+2026-10-28,A,Suresh,Bracket,900,789.0,8.0,4.5
+2026-10-28,B,Dinesh,Shaft,1000,963.0,43.0,5.0
+2026-10-28,C,Suresh,Bracket,1000,919.0,12.0,5.0
+2026-10-29,A,Mahesh,Bracket,1000,878.0,48.0,5.0
+2026-10-29,B,Mahesh,Gear Housing,1100,1120.0,19.0,5.0
+2026-10-29,C,Ramesh,Gear Housing,1100,964.0,24.0,4.5
+2026-10-30,A,Mahesh,Shaft,900,945.0,25.0,4.5
+2026-10-30,B,Dinesh,Gear Housing,900,877.0,13.0,5.0
+2026-10-30,C,Suresh,BRACKET,1100,1130.0,40.0,5.0
+2026-10-31,A,Ramesh,Shaft,900,851.0,6.0,5.0
+2026-10-31,B,Mahesh,Bracket,900,,32.0,5.0
+2026-10-31,C,Dinesh,Shaft,1100,1113.0,12.0,5.0
+2026-11-01,A,Suresh,bracket,900,833.0,34.0,5.0
+2026-11-01,B,Ramesh,Gear Housing,900,861.0,32.0,5.0
+2026-11-01,C,Dinesh,Shaft,1100,970.0,52.0,5.0
+2026-11-02,A,Suresh,Gear Housing,900,835.0,37.0,4.5
+2026-11-02,B,Suresh,SHAFT,1100,1080.0,27.0,4.5
+2026-11-02,C,Suresh,Shaft,900,776.0,17.0,4.5
+2026-11-03,A,,Gear Housing,1100,989.0,54.0,5.0
+2026-11-03,B,Rakesh,Bracket,1000,1043.0,33.0,5.0
+2026-11-03,C,Suresh,Shaft,1100,1030.0,9.0,5.0
+2026-11-04,A,  Mahesh ,Shaft,1000,1011.0,42.0,4.5
+2026-11-04,B,Ramesh,shaft,1000,979.0,34.0,5.0
+2026-11-04,C,Mahesh,Shaft,900,764.0,9.0,4.5
+2026-11-05,A,Rakesh,SHAFT,1100,1102.0,34.0,4.5
+2026-11-05,B,  Rakesh ,Bracket,1000,1057.0,17.0,5.0
+2026-11-05,C,Rakesh,Gear Housing,1100,1071.0,8.0,5.0
+2026-11-06,A,Mahesh,Bracket,900,957.0,10.0,4.5
+2026-11-06,B,Dinesh,shaft,900,813.0,38.0,4.5
+2026-11-06,C,Mahesh,Shaft,1000,945.0,31.0,5.0
+2026-11-07,A,Ramesh,Bracket,1100,1103.0,46.0,5.0
+2026-11-07,B,  Ramesh ,Bracket,900,834.0,48.0,5.0
+2026-11-07,C,Rakesh,Gear Housing,1000,914.0,26.0,4.5
+2026-11-08,A,Suresh,SHAFT,1100,1119.0,24.0,5.0
+2026-11-08,B,  Ramesh ,Shaft,900,902.0,,5.0
+2026-11-08,C,  Mahesh ,Gear Housing,1100,1152.0,47.0,4.5
+2026-08-29,A,Rakesh,Gear Housing,1000,1005.0,29.0,4.5
+2026-10-12,B,,Gear Housing,900,869.0,53.0,4.5
+2026-10-10,B,Mahesh,Gear Housing,1100,1155.0,45.0,4.5
+2026-11-04,B,Ramesh,shaft,1000,979.0,34.0,5.0
+2026-08-11,B,  Ramesh ,Gear Housing,1000,911.0,41.0,4.5
+2026-09-14,C,Dinesh,Shaft,1100,1106.0,6.0,5.0
+2026-10-07,A,Ramesh,Bracket,900,794.0,60.0,5.0
+2026-10-22,C,Ramesh,Shaft,1000,956.0,32.0,5.0
+2026-08-06,B,Ramesh,Gear Housing,1100,1033.0,57.0,4.5
+2026-09-29,A,Ramesh,Gear Housing,1100,1063.0,22.0,4.5
