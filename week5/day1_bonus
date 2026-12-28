@@ -1,0 +1,67 @@
+import pandas as pd
+
+from llm_tools import (
+    ask_llm,
+    parse_json_reply,
+    validate_record
+)
+
+
+NOTES = [
+    "Ramesh B 950 made rej 20 no stop",
+
+    "A shift Dinesh output 1050, rejection 35, stopped 30 min",
+
+    "Mahesh C 850 pcs 15 rejected zero downtime"
+]
+
+
+def build_prompt(note):
+
+    return f"""
+    Extract production data from this shift note.
+
+    Return only one JSON object.
+
+    Required fields:
+    - shift: string
+    - operator: string
+    - actual: integer
+    - rejected: integer
+    - downtime_min: integer
+
+    Use only the information given.
+
+    Example:
+    {{"shift": "A", "operator": "Ramesh",
+      "actual": 960, "rejected": 22,
+      "downtime_min": 15}}
+
+    Note: {note}
+    """
+
+
+rows = []
+
+for note in NOTES:
+
+    reply = ask_llm(build_prompt(note))
+
+    if reply is None:
+        print("Skipped:", note)
+        continue
+
+    record = parse_json_reply(reply)
+
+    problems = validate_record(record)
+
+    if problems:
+        print("Needs checking:", problems)
+
+    else:
+        rows.append(record)
+
+
+df = pd.DataFrame(rows)
+
+print(df)
