@@ -1,0 +1,18 @@
+CHUNKS = [
+    {"id": "SOP-01", "title": "Rejection limit",
+     "text": "If a shift's rejection rate goes above 5 percent, the supervisor must stop the line and inform the quality head before restarting. Rates between 2 and 5 percent must be noted in the shift log."},
+    {"id": "SOP-02", "title": "Shift timings",
+     "text": "Shift A runs from 6 am to 2 pm, shift B from 2 pm to 10 pm and shift C from 10 pm to 6 am. A 30 minute meal break is given in every shift."},
+    {"id": "SOP-03", "title": "Overtime",
+     "text": "Overtime is paid at double the normal piece rate. Overtime beyond 2 hours in a day needs written approval from the plant manager."},
+    {"id": "SOP-04", "title": "Machine maintenance",
+     "text": "Each press machine gets a preventive check every Sunday. If a machine stops for more than 30 minutes, the maintenance team must log the reason in the downtime register."},
+    {"id": "SOP-05", "title": "Wage register",
+     "text": "The wage register is closed on the 25th of each month. Standard piece rates are 4.5 or 5 rupees per good piece, as set for each job."},
+    {"id": "SOP-06", "title": "Safety",
+     "text": "Safety shoes and gloves are compulsory on the shop floor. Any injury must be reported to the supervisor immediately and entered in the accident register within 24 hours."},
+    {"id": "SOP-07", "title": "Production report",
+     "text": "The MIS team sends the daily production report by 9 am. It covers planned quantity, actual quantity, rejected quantity and downtime for each shift of the previous day."},
+    {"id": "SOP-08", "title": "Leave",
+     "text": "Operators must apply for planned leave at least 3 days in advance. Sudden absence must be informed to the supervisor before the shift starts."},
+]
